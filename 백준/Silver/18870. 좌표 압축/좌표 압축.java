@@ -14,6 +14,7 @@ public class Main {
     public static void main(String[] args) throws IOException {
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
         StringTokenizer st = new StringTokenizer(br.readLine());
+
         int N = Integer.parseInt(st.nextToken());
         arr = new long[N];
         result = new long[N];
@@ -34,9 +35,11 @@ public class Main {
         A.put(tmp[0], 0L);
         calculate();
 
+        StringBuilder sb = new StringBuilder();
         for (int i = 0; i < N; i++) {
-            System.out.print(A.get(arr[i]) + " ");
+            sb.append(A.get(arr[i])).append(" ");
         }
+        System.out.println(sb);
     }
 
     private static void calculate() {
